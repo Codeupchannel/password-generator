@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="java.js" defer></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🔐 Password Generator</h1>
+    <p class="subtitle">Generate strong & secure passwords instantly</p>
+
+    <div class="settings">
+
+      <div class="setting-row">
+
+        <label for="length">Length</label>
+
+
+        <input type="number" id="length" min="8" max="64" value="16" />
+
+      </div>
+
+      <!-- ---- خيار عدد كلمات المرور ---- -->
+      <div class="setting-row">
+
+        <label for="count">How many?</label>
+
+        <input type="number" id="count" min="1" max="20" value="1" />
+
+      </div>
+
+      <div class="checks">
+
+        <label class="check">
+         
+          <input type="checkbox" id="lower" checked />
+          <span>a-z</span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="upper" checked />
+          <span>A-Z</span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="digits" checked />
+          <span>0-9</span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="symbols" checked />
+          <span>!@#$%</span>
+        </label>
+
+      </div>
+
+      <!-- ---- خيار استبعاد الأحرف المتشابهة ---- -->
+      <div class="setting-row">
+        <label class="check">
+         
+          <input type="checkbox" id="exclude" />
+          <span>Exclude similar characters (O, 0, l, 1, I)</span>
+        </label>
+      </div>
+
+    </div>
+  
+    <button id="generate" class="btn-generate">⚡ Generate</button>
+
+   
+    <div id="results"></div>
+
+    <button id="copyAll" class="btn-copy-all" hidden>
+      📋 Copy All
+    </button>
+
+  </div>
+  
+
+</body>
+</html>
